@@ -1,11 +1,21 @@
 {
- "updatedAt": "2026-12-02T07:55:17.017Z",
+ "updatedAt": "2026-12-03T09:33:59.384Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "U25OIA-gAUs",
+   "title": "Major I Tickets are LIVE NOW! 🎟️",
+   "publishedAt": "2026-12-02T18:01:38Z",
+   "status": "none",
+   "duration": 14,
+   "season": 2027,
+   "tournament": "Major 1 Tournament",
+   "kind": "short"
+  },
   {
    "id": "I9_zEoVfrOo",
    "title": "#CDL2027 Kickoff Classic | Day 2 (Bravo)",
