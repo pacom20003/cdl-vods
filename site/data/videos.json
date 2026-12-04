@@ -1,11 +1,57 @@
 {
- "updatedAt": "2026-12-04T15:42:46.307Z",
+ "updatedAt": "2026-12-04T22:44:10.195Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "7AHH945QRY0",
+   "title": "Huntsmen vs @teamgentlemates | 2027 Kickoff Classic Monster Matchup | Group Play",
+   "publishedAt": "2026-12-04T21:59:04Z",
+   "status": "none",
+   "duration": 4985,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "DbI23mnzhRY",
+   "title": "JoeD doing it to ‘em 💥",
+   "publishedAt": "2026-12-04T21:23:47Z",
+   "status": "none",
+   "duration": 30,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
+  {
+   "id": "p707JkI6Ois",
+   "title": "#CDL2027 Kickoff Classic | Day 1 (Bravo)",
+   "publishedAt": "2026-12-01T21:34:55Z",
+   "status": "live",
+   "duration": 0,
+   "scheduledStart": "2026-12-04T18:15:00Z",
+   "actualStart": "2026-12-04T18:40:57Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
+  {
+   "id": "NyAACbHPJ8E",
+   "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
+   "publishedAt": "2026-11-30T18:52:32Z",
+   "status": "live",
+   "duration": 0,
+   "scheduledStart": "2026-12-04T18:15:00Z",
+   "actualStart": "2026-12-04T18:16:08Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
   {
    "id": "v-S27qKCLkg",
    "title": "#CDL2027 Kickoff Classic | Day 3",
@@ -41,18 +87,6 @@
    "kind": "broadcast"
   },
   {
-   "id": "p707JkI6Ois",
-   "title": "#CDL2027 Kickoff Classic | Day 1 (Bravo)",
-   "publishedAt": "2026-12-01T21:34:55Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-04T18:15:00Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
    "id": "QXhC70d6HgY",
    "title": "Pick'ems are now LIVE 🎯",
    "publishedAt": "2026-12-01T13:09:11Z",
@@ -81,18 +115,6 @@
    "status": "upcoming",
    "duration": 0,
    "scheduledStart": "2026-12-05T18:30:00Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
-   "id": "NyAACbHPJ8E",
-   "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
-   "publishedAt": "2026-11-30T18:52:32Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-04T18:15:00Z",
    "stream": true,
    "season": 2027,
    "tournament": "Kickoff",
