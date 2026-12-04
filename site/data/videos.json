@@ -1,11 +1,23 @@
 {
- "updatedAt": "2026-12-03T09:33:59.384Z",
+ "updatedAt": "2026-12-04T07:00:06.839Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "v-S27qKCLkg",
+   "title": "#CDL2027 Kickoff Classic | Day 3",
+   "publishedAt": "2026-12-02T20:24:25Z",
+   "status": "upcoming",
+   "duration": 0,
+   "scheduledStart": "2026-12-06T18:30:00Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
   {
    "id": "U25OIA-gAUs",
    "title": "Major I Tickets are LIVE NOW! 🎟️",
