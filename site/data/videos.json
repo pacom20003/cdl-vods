@@ -1,11 +1,81 @@
 {
- "updatedAt": "2026-12-04T22:44:10.195Z",
+ "updatedAt": "2026-12-05T03:50:29.105Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "6Y2WQTRL8pY",
+   "title": "He didn’t see him 🫣😭",
+   "publishedAt": "2026-12-05T02:09:12Z",
+   "status": "none",
+   "duration": 29,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
+  {
+   "id": "6350n9y53LM",
+   "title": "Dashy + Huke 2v4 😳",
+   "publishedAt": "2026-12-05T01:59:24Z",
+   "status": "none",
+   "duration": 28,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
+  {
+   "id": "OX2w8FXsmAY",
+   "title": "@royalravens vs @LAThieves | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-05T01:30:51Z",
+   "status": "none",
+   "duration": 2460,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "rDQI0MaN5Vw",
+   "title": "@VancouverSurge vs @RiyadhFalcons | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-05T01:08:29Z",
+   "status": "none",
+   "duration": 3010,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "njnduj-xtyg",
+   "title": "OMiT Brooklyn vs @OpTicTexas | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-05T00:13:18Z",
+   "status": "none",
+   "duration": 3086,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "ejOa9XV28tk",
+   "title": "Gentle Pink vs @TorontoKOI | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-04T23:59:30Z",
+   "status": "none",
+   "duration": 2526,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "2ieguKtjAWE",
+   "title": "@M80_Boston vs @C9COD | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-04T23:20:36Z",
+   "status": "none",
+   "duration": 3690,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
   {
    "id": "7AHH945QRY0",
    "title": "Huntsmen vs @teamgentlemates | 2027 Kickoff Classic Monster Matchup | Group Play",
@@ -29,9 +99,9 @@
   {
    "id": "p707JkI6Ois",
    "title": "#CDL2027 Kickoff Classic | Day 1 (Bravo)",
-   "publishedAt": "2026-12-01T21:34:55Z",
-   "status": "live",
-   "duration": 0,
+   "publishedAt": "2026-12-05T02:38:40Z",
+   "status": "none",
+   "duration": 26700,
    "scheduledStart": "2026-12-04T18:15:00Z",
    "actualStart": "2026-12-04T18:40:57Z",
    "stream": true,
@@ -42,9 +112,9 @@
   {
    "id": "NyAACbHPJ8E",
    "title": "#CDL2027 Kickoff Classic | Day 1 Alpha",
-   "publishedAt": "2026-11-30T18:52:32Z",
-   "status": "live",
-   "duration": 0,
+   "publishedAt": "2026-12-05T02:36:44Z",
+   "status": "none",
+   "duration": 28651,
    "scheduledStart": "2026-12-04T18:15:00Z",
    "actualStart": "2026-12-04T18:16:08Z",
    "stream": true,
