@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-05T03:50:29.105Z",
+ "updatedAt": "2026-12-05T12:45:30.137Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "8RMUaSHO8_c",
+   "title": "💀💀💀",
+   "publishedAt": "2026-12-05T08:08:27Z",
+   "status": "none",
+   "duration": 17,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
+  {
+   "id": "rjvvWONOxTw",
+   "title": "@FaZeVegas vs Gentle Green | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-05T06:58:38Z",
+   "status": "none",
+   "duration": 4021,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
   {
    "id": "6Y2WQTRL8pY",
    "title": "He didn’t see him 🫣😭",
