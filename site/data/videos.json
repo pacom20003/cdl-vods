@@ -1,11 +1,47 @@
 {
- "updatedAt": "2026-12-05T12:45:30.137Z",
+ "updatedAt": "2026-12-05T20:59:27.360Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "I9_zEoVfrOo",
+   "title": "#CDL2027 Kickoff Classic | Day 2 (Bravo)",
+   "publishedAt": "2026-12-01T21:35:27Z",
+   "status": "live",
+   "duration": 0,
+   "scheduledStart": "2026-12-05T18:30:00Z",
+   "actualStart": "2026-12-05T18:40:42Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
+  {
+   "id": "ysLaUVk2oxc",
+   "title": "#CDL2027 Kickoff Classic | Day 2 Alpha",
+   "publishedAt": "2026-11-30T18:53:01Z",
+   "status": "live",
+   "duration": 0,
+   "scheduledStart": "2026-12-05T18:30:00Z",
+   "actualStart": "2026-12-05T18:30:53Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
+  {
+   "id": "047EZ7WBgGw",
+   "title": "Houston Empire vs @MiamiHeretics | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-05T18:27:49Z",
+   "status": "none",
+   "duration": 8652,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
   {
    "id": "8RMUaSHO8_c",
    "title": "💀💀💀",
@@ -165,18 +201,6 @@
    "kind": "short"
   },
   {
-   "id": "I9_zEoVfrOo",
-   "title": "#CDL2027 Kickoff Classic | Day 2 (Bravo)",
-   "publishedAt": "2026-12-01T21:35:27Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-05T18:30:00Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
    "id": "QXhC70d6HgY",
    "title": "Pick'ems are now LIVE 🎯",
    "publishedAt": "2026-12-01T13:09:11Z",
@@ -193,18 +217,6 @@
    "status": "upcoming",
    "duration": 0,
    "scheduledStart": "2026-12-06T18:30:00Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
-   "id": "ysLaUVk2oxc",
-   "title": "#CDL2027 Kickoff Classic | Day 2 Alpha",
-   "publishedAt": "2026-11-30T18:53:01Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-05T18:30:00Z",
    "stream": true,
    "season": 2027,
    "tournament": "Kickoff",
