@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T18:47:51.910Z",
+ "updatedAt": "2026-12-07T00:45:37.040Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
@@ -7,11 +7,51 @@
  },
  "videos": [
   {
+   "id": "5LboziX8gQc",
+   "title": "​  @LAThieves vs Gentle Green | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-07T00:43:29Z",
+   "status": "none",
+   "duration": 3051,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "KxiJurHPnPI",
+   "title": "​ @VancouverSurge vs @RiyadhFalcons | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-07T00:01:48Z",
+   "status": "none",
+   "duration": 4261,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "OUuxTesEErM",
+   "title": "@M80_Boston vs @C9COD | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-06T21:44:53Z",
+   "status": "none",
+   "duration": 4891,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "7Y-w9SW_XV0",
+   "title": "Huntsmen vs @teamgentlemates | 2027 Kickoff Classic | Group Play",
+   "publishedAt": "2026-12-06T20:03:41Z",
+   "status": "none",
+   "duration": 2920,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
    "id": "SrA3UQodK9I",
    "title": "#CDL2027 Kickoff Classic | Day 3",
    "publishedAt": "2026-11-30T18:53:46Z",
-   "status": "live",
-   "duration": 0,
+   "status": "none",
+   "duration": 21181,
    "scheduledStart": "2026-12-06T18:30:00Z",
    "actualStart": "2026-12-06T18:34:35Z",
    "stream": true,
