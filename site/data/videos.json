@@ -1,11 +1,47 @@
 {
- "updatedAt": "2026-12-07T00:45:37.040Z",
+ "updatedAt": "2026-12-07T22:46:41.661Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "xQreAOaY0wI",
+   "title": "#CDL2027 Kickoff Classic | Championship Sunday",
+   "publishedAt": "2026-12-07T18:57:06Z",
+   "status": "upcoming",
+   "duration": 0,
+   "scheduledStart": "2026-12-13T18:30:00Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Championship",
+   "kind": "broadcast"
+  },
+  {
+   "id": "KzlDFqh3b8E",
+   "title": "#CDL2027 Kickoff Classic | Day 2 Playoffs",
+   "publishedAt": "2026-12-07T18:55:53Z",
+   "status": "upcoming",
+   "duration": 0,
+   "scheduledStart": "2026-12-12T18:30:00Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
+  {
+   "id": "ngHZ-xMJfWk",
+   "title": "#CDL2027 Kickoff Classic | Day 1 Playoffs",
+   "publishedAt": "2026-12-07T18:54:49Z",
+   "status": "upcoming",
+   "duration": 0,
+   "scheduledStart": "2026-12-11T18:30:00Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
   {
    "id": "5LboziX8gQc",
    "title": "​  @LAThieves vs Gentle Green | 2027 Kickoff Classic | Group Play",
@@ -316,18 +352,6 @@
    "duration": 28651,
    "scheduledStart": "2026-12-04T18:15:00Z",
    "actualStart": "2026-12-04T18:16:08Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
-   "id": "v-S27qKCLkg",
-   "title": "#CDL2027 Kickoff Classic | Day 3",
-   "publishedAt": "2026-12-02T20:24:25Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-06T18:30:00Z",
    "stream": true,
    "season": 2027,
    "tournament": "Kickoff",
