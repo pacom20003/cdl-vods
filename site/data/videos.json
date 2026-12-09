@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-07T22:46:41.661Z",
+ "updatedAt": "2026-12-09T18:11:29.505Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "2N1y-DNeXFc",
+   "title": "The first TOP 5 PLAYS of the #CDL2027 season 💥",
+   "publishedAt": "2026-12-09T17:36:52Z",
+   "status": "none",
+   "duration": 114,
+   "season": 2027,
+   "tournament": null,
+   "kind": "show"
+  },
+  {
+   "id": "smcasZCv0cA",
+   "title": "Kickoff Classic Top 5 Plays | Weekend 1",
+   "publishedAt": "2026-12-09T15:48:50Z",
+   "status": "none",
+   "duration": 115,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "show"
+  },
   {
    "id": "xQreAOaY0wI",
    "title": "#CDL2027 Kickoff Classic | Championship Sunday",
