@@ -1,11 +1,94 @@
 {
- "updatedAt": "2026-12-09T18:11:29.505Z",
+ "updatedAt": "2026-12-12T07:55:10.293Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "Ib4FGCbFoaI",
+   "title": "Houston Empire vs @VancouverSurge | Kickoff Classic | Losers Round 1",
+   "publishedAt": "2026-12-12T00:36:21Z",
+   "status": "none",
+   "duration": 3710,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "r7NJMFJUgO8",
+   "title": "@OpTicTexas vs @LAThieves | Kickoff Classic | Winners Round 1",
+   "publishedAt": "2026-12-11T23:14:01Z",
+   "status": "none",
+   "duration": 3435,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "p-r8b0StT0A",
+   "title": "Houston Empire vs @M80_Boston | Kickoff Classic | Winners Round 1",
+   "publishedAt": "2026-12-11T22:03:13Z",
+   "status": "none",
+   "duration": 2911,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "s7LNXiJizVg",
+   "title": "@FaZeVegas vs @VancouverSurge | Kickoff Classic | Winners Round 1",
+   "publishedAt": "2026-12-11T21:04:19Z",
+   "status": "none",
+   "duration": 2786,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "Ymvx0nv7vjY",
+   "title": "@TorontoKOI vs @teamgentlemates | Kickoff Classic | Winners Round 1",
+   "publishedAt": "2026-12-11T19:52:58Z",
+   "status": "none",
+   "duration": 2650,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "ngHZ-xMJfWk",
+   "title": "#CDL2027 Kickoff Classic | Day 1 Playoffs",
+   "publishedAt": "2026-12-12T01:21:20Z",
+   "status": "none",
+   "duration": 22096,
+   "scheduledStart": "2026-12-11T18:30:00Z",
+   "actualStart": "2026-12-11T18:29:54Z",
+   "stream": true,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "broadcast"
+  },
+  {
+   "id": "y3ti8vdB3kA",
+   "title": "#CDL2027 Team Packs are LIVE. 🔥",
+   "publishedAt": "2026-12-11T18:00:19Z",
+   "status": "none",
+   "duration": 54,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
+  {
+   "id": "c3HBVcUiLWo",
+   "title": "#CDL2027 Team Packs are LIVE. 🔥",
+   "publishedAt": "2026-12-11T18:00:17Z",
+   "status": "none",
+   "duration": 54,
+   "season": 2027,
+   "tournament": null,
+   "kind": "short"
+  },
   {
    "id": "2N1y-DNeXFc",
    "title": "The first TOP 5 PLAYS of the #CDL2027 season 💥",
@@ -45,18 +128,6 @@
    "status": "upcoming",
    "duration": 0,
    "scheduledStart": "2026-12-12T18:30:00Z",
-   "stream": true,
-   "season": 2027,
-   "tournament": "Kickoff",
-   "kind": "broadcast"
-  },
-  {
-   "id": "ngHZ-xMJfWk",
-   "title": "#CDL2027 Kickoff Classic | Day 1 Playoffs",
-   "publishedAt": "2026-12-07T18:54:49Z",
-   "status": "upcoming",
-   "duration": 0,
-   "scheduledStart": "2026-12-11T18:30:00Z",
    "stream": true,
    "season": 2027,
    "tournament": "Kickoff",
