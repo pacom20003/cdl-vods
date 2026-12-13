@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-12T23:28:26.215Z",
+ "updatedAt": "2026-12-13T10:09:26.629Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "Qn5T4WrqfVE",
+   "title": "@OpTicTexas vs Houston Empire | Kickoff Classic | Losers Round 2",
+   "publishedAt": "2026-12-13T01:00:06Z",
+   "status": "none",
+   "duration": 3650,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
+  {
+   "id": "ujdEUJ3a1kY",
+   "title": "@M80_Boston vs @teamgentlemates | Kickoff Classic | Losers Round 2",
+   "publishedAt": "2026-12-12T23:43:38Z",
+   "status": "none",
+   "duration": 2650,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
   {
    "id": "Qt5jn8a4twk",
    "title": "@OpTicTexas vs @TorontoKOI | Kickoff Classic | Winners Round 2",
@@ -39,9 +59,9 @@
   {
    "id": "KzlDFqh3b8E",
    "title": "#CDL2027 Kickoff Classic | Day 2 Playoffs",
-   "publishedAt": "2026-12-07T18:55:53Z",
-   "status": "live",
-   "duration": 0,
+   "publishedAt": "2026-12-13T01:24:34Z",
+   "status": "none",
+   "duration": 23627,
    "scheduledStart": "2026-12-12T18:30:00Z",
    "actualStart": "2026-12-12T18:30:20Z",
    "stream": true,
