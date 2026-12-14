@@ -1,11 +1,21 @@
 {
- "updatedAt": "2026-12-14T01:51:40.182Z",
+ "updatedAt": "2026-12-14T16:30:51.315Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "XuHDF4ZxUXY",
+   "title": "@FaZeVegas vs @teamgentlemates | Kickoff Classic | Grand Finals",
+   "publishedAt": "2026-12-14T01:51:11Z",
+   "status": "none",
+   "duration": 5101,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "match"
+  },
   {
    "id": "niYYt337IdU",
    "title": "@TorontoKOI vs @teamgentlemates | Kickoff Classic | Losers Finals",
@@ -39,9 +49,9 @@
   {
    "id": "xQreAOaY0wI",
    "title": "#CDL2027 Kickoff Classic | Championship Sunday",
-   "publishedAt": "2026-12-07T18:57:06Z",
-   "status": "live",
-   "duration": 0,
+   "publishedAt": "2026-12-14T02:29:54Z",
+   "status": "none",
+   "duration": 26784,
    "scheduledStart": "2026-12-13T18:30:00Z",
    "actualStart": "2026-12-13T18:29:50Z",
    "stream": true,
