@@ -1,11 +1,31 @@
 {
- "updatedAt": "2026-12-14T16:30:51.315Z",
+ "updatedAt": "2026-12-16T06:30:45.254Z",
  "channel": {
   "id": "UCbLIqv9Puhyp9_ZjVtfOy7w",
   "title": "Call of Duty League",
   "handle": "@CODLeague"
  },
  "videos": [
+  {
+   "id": "xA0WXXXgOHo",
+   "title": "TOP 5 PLAYS from Wk 2 of the Kickoff Classic 💥",
+   "publishedAt": "2026-12-15T18:27:58Z",
+   "status": "none",
+   "duration": 124,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "show"
+  },
+  {
+   "id": "L-DeR43bNgY",
+   "title": "2027 Kickoff Classic Top 5 Plays | Bracket Play",
+   "publishedAt": "2026-12-15T18:08:24Z",
+   "status": "none",
+   "duration": 126,
+   "season": 2027,
+   "tournament": "Kickoff",
+   "kind": "show"
+  },
   {
    "id": "XuHDF4ZxUXY",
    "title": "@FaZeVegas vs @teamgentlemates | Kickoff Classic | Grand Finals",
